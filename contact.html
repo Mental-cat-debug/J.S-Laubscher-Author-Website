@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with J.S. Laubscher.">
+  <title>Contact | J.S. Laubscher</title>
+  <script>
+    try {
+      var t = localStorage.getItem('theme');
+      if (!t && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" href="favicon.ico" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">J.S. Laubscher</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <p class="eyebrow">Correspondence</p>
+      <h1>Contact</h1>
+      <p class="lede">I read every message. Write to me below.</p>
+    </div>
+
+    <div class="contact-grid">
+      <section>
+        <!-- No third-party service: the script opens the visitor's email app with the message addressed to you -->
+        <form id="contact-form" action="mailto:Jad3lbr@gmail.com" method="post" enctype="text/plain" novalidate>
+          <p>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" aria-describedby="name-error">
+            <span class="field-error" id="name-error"></span>
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+            <span class="field-error" id="email-error"></span>
+          </p>
+          <p>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="7" required aria-describedby="message-error"></textarea>
+            <span class="field-error" id="message-error"></span>
+          </p>
+          <button type="submit">Send message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="privacy-note">Your name and email are only used to reply to your message. They aren't stored on this website, shared or added to any mailing list.</p>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <aside class="contact-aside">
+        <h2>Media and rights</h2>
+        <p>For interviews, review copies and rights enquiries:</p>
+        <p><a href="mailto:Jad3lbr@gmail.com">Jad3lbr@gmail.com</a></p>
+      </aside>
+    </div>
+  </main>
+
+<footer class="site-footer">
+    <a class="brand" href="index.html">J.S. Laubscher</a>
+    <ul>
+      <li><a href="https://www.instagram.com/j.s__laubscher/">Instagram</a></li>
+      <li><a href="https://www.tiktok.com/@j.s__laubscher">Tiktok</a></li>
+      <li><a href="https://www.goodreads.com/author/show/74139977.J_S_Laubscher">Goodreads</a></li>
+    </ul>
+    <small>&copy; <span id="year">2026</span> J.S. Laubscher. All rights reserved.</small>
+  </footer>
+
+</body>
+</html>

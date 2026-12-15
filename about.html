@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About J.S. Laubscher: biography, writing journey and awards.">
+  <title>About | J.S. Laubscher</title>
+  <script>
+    try {
+      var t = localStorage.getItem('theme');
+      if (!t && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" href="favicon.ico" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">J.S. Laubscher</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="split flip" style="padding-top:72px">
+      <div class="portrait">
+        <img src="Author-Photo.jpg" alt="Portrait of J.S. Laubscher" width="400" height="480">
+      </div>
+      <div>
+        <p class="eyebrow">About the author</p>
+        <h1>J.S. Laubscher</h1>
+        <p class="lede">J.S Laubscher writes Romance and Murder mystery aimed at teenagers and young adults.</p>
+      </div>
+    </section>
+
+    <div class="ornament" aria-hidden="true"><span></span></div>
+    <section class="prose">
+      <p>
+        I'm J.S. Laubscher, or Jade, an indie author who grew up and lives in South Africa. I published my
+          debut novel, <em>Enchanted Roses</em>, when I was 17.
+      </p>
+      <h2>My Writing Journey</h2>
+      <p>
+        I started writing stories as soon as I was able to understand how to read and write.
+        My oldest memories are of my sisters and I taking scrap paper and gluing it together
+        to write our own books. That's where my writing journey started.
+      </p>
+      <p>
+        As I got older I started writing books on wattpad. My favourite genre was murder mystery
+        and I would write elaborate stories about detectives bringing justice to victims of horrific 
+        crimes. I never made those stories public but thats how I learned how much of a passion I 
+        had for writing and storytelling.
+      </p>
+      <p>
+        When I was 15 I wrote an English essay titled "We met under the willow tree". It was short and
+        poorly written but something in it inspired me. That was the start of Enchanted Roses. 
+        While alot has changed the willow tree and main character Salem remained the same.
+        I spent around 2 years writing alongside finishing high school and finally published my
+        book at 17 years old right after I graduated matric.
+      </p>
+      <p>
+        Now I'm finally a published author at 18. I plan to continue writing and I hope my
+        writing inspires other little girls to write and share their own stories one day.
+        This is not and never will be about money, but rather about sharing my passion with 
+        the world.
+      </p>
+    </section>
+
+  </main>
+
+<footer class="site-footer">
+    <a class="brand" href="index.html">J.S. Laubscher</a>
+    <ul>
+      <li><a href="https://www.instagram.com/j.s__laubscher/">Instagram</a></li>
+      <li><a href="https://www.tiktok.com/@j.s__laubscher">Tiktok</a></li>
+      <li><a href="https://www.goodreads.com/author/show/74139977.J_S_Laubscher">Goodreads</a></li>
+    </ul>
+    <small>&copy; <span id="year">2026</span> J.S. Laubscher. All rights reserved.</small>
+  </footer>
+
+</body>
+</html>

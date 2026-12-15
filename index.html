@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official website of J.S. Laubscher, author of Enchanted Roses.">
+  <title>Home | J.S. Laubscher</title>
+  <script>
+    try {
+      var t = localStorage.getItem('theme');
+      if (!t && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" href="favicon.ico" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">J.S. Laubscher</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Romance and Murder Mystery Author</p>
+        <h1>J.S. Laubscher</h1>
+        <p class="lede">Your soon to be favourite romantic mystery author.</p>
+        <p class="actions">
+          <a class="button" href="books.html">Explore the books</a>
+          <a class="button ghost" href="about.html">About the author</a>
+        </p>
+      </div>
+      <figure class="book-cover">
+        <img src="Enchanted-Roses-cover.jpg" alt="Cover of Enchanted Roses" width="300" height="450">
+        <figcaption>New release: Enchanted Roses</figcaption>
+      </figure>
+    </section>
+
+    <div class="ornament" aria-hidden="true"><span></span></div>
+    <section class="split">
+      <div>
+        <p class="eyebrow">The writer</p>
+        <h2>Meet J.S. Laubscher</h2>
+        <p>I'm a South african indie Author. I enjoy writing, drawing, and other creative hobbies.</p>
+        <p><a href="about.html">Read more about me</a></p>
+      </div>
+      <div class="portrait">
+        <img src="Author-Photo.jpg" alt="Portrait of J.S. Laubscher" width="400" height="480">
+      </div>
+    </section>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html">J.S. Laubscher</a>
+    <ul>
+      <li><a href="https://www.instagram.com/j.s__laubscher/">Instagram</a></li>
+      <li><a href="https://www.tiktok.com/@j.s__laubscher">Tiktok</a></li>
+      <li><a href="https://www.goodreads.com/author/show/74139977.J_S_Laubscher">Goodreads</a></li>
+    </ul>
+    <small>&copy; <span id="year">2026</span> J.S. Laubscher. All rights reserved.</small>
+  </footer>
+  </main>
+</body>
+</html>
